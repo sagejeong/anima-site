@@ -16,7 +16,7 @@ export type FacilitySettings = {
 const DEFAULT_SETTINGS: FacilitySettings = {
   siteName: "ANiMA Hub",
   adminName: "아니마",
-  email: "sagejeong999@gmail.com",
+  email: "anima.with@gmail.com",
 };
 
 export function readFacilitySettings(): FacilitySettings {
